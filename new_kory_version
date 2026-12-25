@@ -1,6 +1,6 @@
 {
-  "ios_version": "1.5.1",
-  "android_version": "1.5.2",
+  "ios_version": "1.5.8",
+  "android_version": "1.5.8",
   "ios_inspection": false,
   "android_inspection": false,
   "ios_inspection_reason": null,
